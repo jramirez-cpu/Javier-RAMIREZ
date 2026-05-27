@@ -1,0 +1,6 @@
+{
+  "name": "FitTrack",
+  "description": "FitTrack - RPG gym tracker inspired by Solo Leveling with character level-ups, muscle heatmaps, nutrition analysis, and aesthetic designs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
